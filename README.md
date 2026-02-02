@@ -15,6 +15,7 @@ Um jogo de quiz interativo desenvolvido em Go, com perguntas carregadas de um ar
 ```
 quiz-game-go/
 ├── main.go              # Ponto de entrada da aplicação
+├── quiz-go              # Executável compilado
 ├── go.mod               # Definição do módulo Go
 ├── quiz-go.csv          # Arquivo com as perguntas
 ├── game/
@@ -29,11 +30,7 @@ quiz-game-go/
 
 ## 🚀 Como Executar
 
-### Pré-requisitos
-
-- Go 1.23 ou superior instalado
-
-### Executando o jogo
+### Executar o jogo
 
 ```bash
 # Clone o repositório
@@ -43,6 +40,14 @@ git clone https://github.com/allesoares95/quiz-game-go.git
 cd quiz-game-go
 
 # Execute o jogo
+./quiz-go
+```
+
+### Alternativa: Executar com Go
+
+Se preferir executar sem usar o binário compilado:
+
+```bash
 go run main.go
 ```
 
